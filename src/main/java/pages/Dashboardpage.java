@@ -12,7 +12,7 @@ import org.openqa.selenium.interactions.Actions;
 public class Dashboardpage {
 	
 WebDriver driver;
-Actions act = new Actions(driver);	
+	
 	
 public Dashboardpage (WebDriver driver) {
 		
@@ -82,7 +82,7 @@ public Dashboardpage (WebDriver driver) {
 		driver.findElement(firstname).sendKeys(Firstname);
 		driver.findElement(middlename).sendKeys(Middlename);
 		driver.findElement(lastname).sendKeys(Lastname);
-		
+		Actions act = new Actions(driver);
 		act.sendKeys(Keys.TAB).perform();
 		act.sendKeys(Keys.CLEAR).perform();
 		act.sendKeys("86898330").perform();
@@ -110,7 +110,7 @@ public Dashboardpage (WebDriver driver) {
 		List <WebElement> role_status_tab = driver.findElements(By.xpath("//div[text()='-- Select --']"));
 		role_status_tab.get(0).click();
 		
-		
+		Actions act = new Actions(driver);
 		act.sendKeys(Keys.ARROW_DOWN).perform();
 		act.sendKeys(Keys.ENTER).perform();
 		act.sendKeys(Keys.TAB).perform();
